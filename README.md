@@ -93,13 +93,28 @@ A collaborative browser-based code editor project.
 🔗 [View ShareCode Repository](https://github.com/vitthalkhadse/SHARE-CODE)
 
 ---
-
-## 📈 Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=vitthalkhadse&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7" />
 </p>
 
+<table>
+  <tr>
+    <td width="50%">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
+    </td>
+    <td width="50%">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
+    </td>
+    <td width="50%">
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&utcOffset=5.5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
+    </td>
+  </tr>
+</table>
 ---
 
 ## 🎓 About Me
