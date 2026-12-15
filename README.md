@@ -34,12 +34,12 @@
 
 ---
 
- <br>
-    <img align="center"src = "https://i.pinimg.com/originals/e6/da/c1/e6dac1038095d76596e8b1bd9653f569.gif" width = "500">
-    <li>
-     <b><img align="center"src = "https://github.com/huy232/huy232/blob/main/image/about-me.gif?raw=true" width = "200"></b>
-    </li>
-<br>
+
+<div align="center" style="display: flex; justify-content: center; align-items: center; gap: 20px;">
+    <img src="https://i.pinimg.com/originals/e6/da/c1/e6dac1038095d76596e8b1bd9653f569.gif" width="500">
+    <img src="https://github.com/huy232/huy232/blob/main/image/about-me.gif?raw=true" width="200">
+</div>
+
 
 
 
