@@ -34,22 +34,11 @@
 
 ---
 
-## 📊 The Numbers
+ <br>
+    <img align="center"src = "https://i.pinimg.com/originals/e6/da/c1/e6dac1038095d76596e8b1bd9653f569.gif" width = "500">
+<br>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=vitthalkhadse&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vitthalkhadse&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=vitthalkhadse&theme=tokyonight&hide_border=true" width="70%" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=vitthalkhadse&theme=tokyonight&no-frame=true&row=1&column=6" width="100%" />
-</p>
-
----
 
 ## 🛠️ Tools I Use
 
