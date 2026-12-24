@@ -70,21 +70,12 @@
 
 ---
 
-## 💻 My Projects
+[![Emin's github activity graph](https://github-readme-activity-graph-nu.vercel.app/graph?username=Epsilon-Alpha&custom_title=Emin's%20Contribution%20Graph&hide_border=true&theme=tokyo-night&bg_color=none)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
-### 🔹 ShareCode
 
-A collaborative browser-based code editor project.
 
-**Technologies:**
-- React + Vite
-- Node.js + Express
-- PostgreSQL
-- Socket.IO
-- Yjs
-- Docker
 
-🔗 [View ShareCode Repository](https://github.com/vitthalkhadse/SHARE-CODE)
+
 
 ---
 <p align="center">
