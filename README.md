@@ -11,9 +11,7 @@
   </a>
 </p>
 
-<p align="center">
-  <img src="./assets/saro-divider.svg" width="100%" alt="" />
-</p>
+
 <!-- CommitVerse: singularity -->
 <p align="center">
   <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" width="100%" />
@@ -21,9 +19,7 @@
 <div align="center">
 <img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
 </div>
-<p align="center">
-  <img src="./assets/saro-divider.svg" width="100%" alt="" />
-</p>
+
 <p align="center">
   <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7D2D1&background=FFD8D600&width=435&lines=DevOps+Engineer+%C2%B7+Cloud+Enthusiast;Learning+AWS+%C2%B7+Docker+%C2%B7+Kubernetes;CI%2FCD+%C2%B7+Linux+%C2%B7+Infrastructure+Automation;Building+my+journey+in+Cloud+%26+DevOps" alt="DevOps Engineer · Cloud Computing Enthusiast · CI/CD & Infrastructure Automation">
@@ -36,6 +32,8 @@
   <a href="mailto:vitthalkhadse74@gmail.com"><img src="https://img.shields.io/badge/Email-vitthalkhadse74%40gmail.com-C4552A?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <img src="https://komarev.com/ghpvc/?username=vitthalkhadse&style=flat-square&color=5FBFF7&label=Profile+Views" alt="Profile views">
 </p>
+
+![DevOps Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=NO%20MANUAL%20DEPLOYS.%20NO%20FRAGILE%20INFRA.%20NO%20EXCUSES.&author=BUILT%20DIFFERENT.%20AUTOMATED%20DIFFERENT.)
 
 
 ---
