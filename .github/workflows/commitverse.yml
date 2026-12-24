@@ -1,0 +1,42 @@
+name: Update CommitVerse animations
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '23 2 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: commitverse-${{ github.ref }}
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Fetch pinned CommitVerse generator
+        run: |
+          engine="$RUNNER_TEMP/commitverse-engine"
+          mkdir -p "$engine/scripts" "$engine/src"
+          base="https://raw.githubusercontent.com/RaghavSharma006/CommitVerse/878ae1b7a239395589747dfb5c2fcc16eab2f43f"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 10 --max-time 30 "$base/scripts/generate.mjs" -o "$engine/scripts/generate.mjs"
+          curl --fail --silent --show-error --location --retry 3 --connect-timeout 10 --max-time 30 "$base/src/engine.mjs" -o "$engine/src/engine.mjs"
+      - name: Generate animations
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          CONTRIBUTION_TOKEN: ${{ secrets.CONTRIBUTION_TOKEN }}
+        run: node "$RUNNER_TEMP/commitverse-engine/scripts/generate.mjs" --username "$GITHUB_REPOSITORY_OWNER" --theme singularity --mode dark --speed 1 --seed default --out assets/commitverse
+      - name: Commit changed SVGs
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add assets/commitverse
+          if git diff --cached --quiet; then
+            echo 'No animation changes'
+          else
+            git commit -m 'chore: refresh CommitVerse animations'
+            git push
+          fi
