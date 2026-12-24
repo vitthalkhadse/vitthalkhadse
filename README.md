@@ -16,6 +16,10 @@
 <p align="center">
   <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" width="100%" />
 </p>
+<ul>
+<img src="img/oz-yarimasu-hands-on-head.gif" align="right" width="220" />
+</ul>
+</div>
 
 
 <p align="center">
@@ -32,13 +36,6 @@
 </p>
 
 ![DevOps Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=NO%20MANUAL%20DEPLOYS.%20NO%20FRAGILE%20INFRA.%20NO%20EXCUSES.&author=BUILT%20DIFFERENT.%20AUTOMATED%20DIFFERENT.)
-
-
-<ul>
-<img src="img/oz-yarimasu-hands-on-head.gif" align="right" width="220" />
-</ul>
-</div>
-
 
 
 
