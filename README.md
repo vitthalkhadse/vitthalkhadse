@@ -16,9 +16,7 @@
 <p align="center">
   <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" width="100%" />
 </p>
-<div align="center">
-<img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
-</div>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
@@ -57,7 +55,13 @@
   <img src="https://skillicons.dev/icons?i=linux,docker,aws,kubernetes,githubactions&theme=dark" />
 </p>
 
----
+<div align="center">
+<img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
+</div>
+<ul>
+  <img src="img/oz-yarimasu-hands-on-head.gif" align="right" width="220" />
+</ul>
+
 
 ## 🚀 Currently Learning
 
