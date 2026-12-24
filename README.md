@@ -10,12 +10,14 @@
     <img src="https://komarev.com/ghpvc/?username=vitthalkhadse&label=PROFILE%20VIEWS&color=7C3AED&style=for-the-badge" />
   </a>
 </p>
+
 <p align="center">
   <picture>
-   <!-- CommitVerse: singularity -->
-![Commit Singularity](./assets/commitverse/singularity.svg)
+    <!-- CommitVerse: singularity -->
+    <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" />
   </picture>
 </p>
+
 
 <p align="center">
   <a href="https://git.io/typing-svg">
