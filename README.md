@@ -68,14 +68,9 @@
 
 
 <!-- CommitVerse: garden -->
+<!-- CommitVerse: garden -->
 <p align="center">
   <img src="./assets/commitverse/garden.svg" alt="Commit Garden" width="100%" />
-  <img src="./assets/commitverse/file2.svg" alt="CommitVerse 2" width="49%" />
-  <img src="./assets/commitverse/file3.svg" alt="CommitVerse 3" width="49%" />
-  <img src="./assets/commitverse/file4.svg" alt="CommitVerse 4" width="49%" />
-  <img src="./assets/commitverse/file5.svg" alt="CommitVerse 5" width="49%" />
-  <img src="./assets/commitverse/file6.svg" alt="CommitVerse 6" width="49%" />
-  <img src="./assets/commitverse/file7.svg" alt="CommitVerse 7" width="49%" />
 </p>
 </div>
 
