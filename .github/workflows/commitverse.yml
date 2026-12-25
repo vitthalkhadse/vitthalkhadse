@@ -28,7 +28,7 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           CONTRIBUTION_TOKEN: ${{ secrets.CONTRIBUTION_TOKEN }}
-        run: node "$RUNNER_TEMP/commitverse-engine/scripts/generate.mjs" --username "$GITHUB_REPOSITORY_OWNER" --theme singularity --mode dark --speed 2 --seed default --out assets/commitverse
+        run: node "$RUNNER_TEMP/commitverse-engine/scripts/generate.mjs" --username "$GITHUB_REPOSITORY_OWNER" --theme garden --mode dark --speed 1 --seed default --out assets/commitverse
       - name: Commit changed SVGs
         run: |
           git config user.name 'github-actions[bot]'
