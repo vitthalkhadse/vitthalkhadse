@@ -29,23 +29,7 @@
 </td>
 
 <td>
-
- <details>
-<summary>English</summary>
-
-<a href="YOUR_GITHUB_PROFILE_LINK">
-  <img src="./docs/assets/devops-banner-en.svg" width="100%" alt="Vitthal - Aspiring DevOps Engineer" title="Vitthal | DevOps Engineer"/>
-</a>
-
-<details>
-<summary><sub>⇄ ⚙️ Terminal Edition</sub></summary>
-
-<a href="YOUR_GITHUB_PROFILE_LINK">
-  <img src="./docs/assets/devops-banner-terminal.svg" width="100%" alt="DevOps Terminal Edition"/>
-</a>
-
-</details>
-</details>
+<img width="1000" height="270" alt="Header1" src="https://github.com/user-attachments/assets/b46cb93e-fdc0-4536-8520-10e339b456a1" />
 
 </td>
 
