@@ -30,32 +30,22 @@
 
 <td>
 
-<details>
+ <details>
+<summary>English</summary>
 
 <a href="YOUR_GITHUB_PROFILE_LINK">
-  <img
-    src="./docs/assets/devops-banner-en.svg"
-    width="100%"
-    alt="Hi! I'm Vitthal, an aspiring DevOps Engineer. Exploring Python, Linux, Docker, Kubernetes, Cloud and Automation."
-    title="Vitthal | DevOps Engineer"
-  />
+  <img src="./docs/assets/devops-banner-en.svg" width="100%" alt="Vitthal - Aspiring DevOps Engineer" title="Vitthal | DevOps Engineer"/>
 </a>
 
 <details>
 <summary><sub>⇄ ⚙️ Terminal Edition</sub></summary>
 
 <a href="YOUR_GITHUB_PROFILE_LINK">
-  <img
-    src="./docs/assets/devops-banner-terminal.svg"
-    width="100%"
-    alt="Terminal edition of my DevOps banner"
-    title="DevOps Terminal Edition"
-  />
+  <img src="./docs/assets/devops-banner-terminal.svg" width="100%" alt="DevOps Terminal Edition"/>
 </a>
 
 </details>
 </details>
-
 
 </td>
 
