@@ -84,7 +84,26 @@
   <img src="https://komarev.com/ghpvc/?username=vitthalkhadse&style=flat-square&color=5FBFF7&label=Profile+Views" alt="Profile views">
 </p>
 
-![DevOps Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=NO%20MANUAL%20DEPLOYS.%20NO%20FRAGILE%20INFRA.%20NO%20EXCUSES.&author=BUILT%20DIFFERENT.%20AUTOMATED%20DIFFERENT.)
+
+<table width="100%">
+  <tr>
+    <td width="65%" align="center" valign="middle">
+      <img
+        src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=NO%20MANUAL%20DEPLOYS.%20NO%20FRAGILE%20INFRA.%20NO%20EXCUSES.&author=BUILT%20DIFFERENT.%20AUTOMATED%20DIFFERENT."
+        width="100%"
+        alt="DevOps Quote"
+      />
+    </td>
+
+<td width="35%" align="center" valign="middle">
+      <img
+        src="https://github.com/user-attachments/assets/07c2e3ac-61c6-4ba3-9452-e9228355ccd7"
+        width="220"
+        alt="DevOps Profile Artwork"
+      />
+    </td>
+  </tr>
+</table>
 
 
 
