@@ -87,8 +87,8 @@
 
 <table width="100%">
   <tr>
-    <td width="45%" align="center" valign="middle">
-```text
+    <td width="65%" valign="middle" align="left">
+      <pre>
 ------------------------------------------------------------
 username: vitthal
 whoami: aspiring devops engineer
@@ -100,19 +100,18 @@ tools: git, github, vscode, linux, terminal
 focus: infrastructure automation, ci/cd, cloud engineering
 hobbies: programming, gaming, anime
 ------------------------------------------------------------
-```
+      </pre>
     </td>
 
-<td width="35%" align="center" valign="middle">
+  <td width="35%" align="center" valign="middle">
       <img
         src="https://github.com/user-attachments/assets/07c2e3ac-61c6-4ba3-9452-e9228355ccd7"
         width="220"
-        alt="DevOps Profile Artwork"
+        alt="Profile Artwork"
       />
     </td>
   </tr>
 </table>
-
 
 
 ## 🛠️ Tools I Use
