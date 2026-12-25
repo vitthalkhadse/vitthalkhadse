@@ -88,11 +88,20 @@
 <table width="100%">
   <tr>
     <td width="65%" align="center" valign="middle">
-      <img
-        src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light&quote=NO%20MANUAL%20DEPLOYS.%20NO%20FRAGILE%20INFRA.%20NO%20EXCUSES.&author=BUILT%20DIFFERENT.%20AUTOMATED%20DIFFERENT."
-        width="100%"
-        alt="DevOps Quote"
-      />
+     ```text
+------------------------------------------------------------
+username: vitthal
+whoami: aspiring devops engineer, automation enthusiast
+pronouns: he/him
+os: arch linux
+role: integrated mca student
+languages: python, bash, yaml, sql
+learning: devops, docker, kubernetes, terraform, cloud
+tools: git, github, vscode, linux, terminal
+focus: infrastructure automation, ci/cd, cloud engineering
+hobbies: programming, gaming, anime
+------------------------------------------------------------
+```
     </td>
 
 <td width="35%" align="center" valign="middle">
