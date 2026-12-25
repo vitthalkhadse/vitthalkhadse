@@ -29,7 +29,7 @@
 </td>
 
 <td>
-  ```html
+
 <details>
 
 <a href="YOUR_GITHUB_PROFILE_LINK">
@@ -55,7 +55,7 @@
 
 </details>
 </details>
-```
+
 
 </td>
 
