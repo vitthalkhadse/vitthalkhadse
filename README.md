@@ -20,9 +20,29 @@
   </tr>
 </table>
 
-<p align="center">
+<table align="center" cellspacing="0" cellpadding="0">
+<tr>
+<td>
+  <img src="https://files.catbox.moe/an1iot.png"
+       height="300"
+       style="display:block; border-radius:8px; margin:0;">
+</td>
+
+<td>
+  <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:312E81,100:7C3AED&height=200&section=header&text=Vitthal%20Khadse&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20DevOps%20Engineer&descAlignY=58&descSize=18" width="100%" />
 </p>
+</td>
+
+<td>
+  <img src="https://files.catbox.moe/b04xyt.png"
+       height="300"
+       style="display:block; border-radius:8px; margin:0;">
+</td>
+</tr>
+</table>
+<br>
+
 <h2 align="center">Hey there! <img height="35" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h2>
 
 <p align="center">
