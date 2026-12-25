@@ -67,10 +67,9 @@
 </p>
 
 
-<img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
-<!-- CommitVerse: singularity -->
+<!-- CommitVerse: garden -->
 <p align="center">
-  <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" width="100%" />
+  <img src="./assets/commitverse/garden.svg" alt="Commit Garden" width="100%" />
 </p>
 </div>
 
@@ -214,3 +213,5 @@ Sunday           115 commits   ███░░░░░░░░░░░░░�
    <img src="https://count.getloli.com/@vee1e?name=vee1e&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,50:312E81,100:0B1026&height=100&section=footer" width="100%" />
 </p>
+
+<img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
