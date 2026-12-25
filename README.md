@@ -71,51 +71,43 @@
 <!--START_SECTION:waka-->
 ![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-672%20hrs%2059%20mins-blue?style=flat)
 
+## ⚙️ DevOps Activity Stats
+
+![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-672%20hrs%2059%20mins-blue?style=flat)
+
 **I'm a DevOps Night Owl 🌙**
 
 ```text
-☀️ Morning       244 commits   ████░░░░░░░░░░░░░░░░  14.40%
-🌆 Daytime       536 commits   ████████░░░░░░░░░░░░  31.62%
-🌃 Evening       646 commits   ██████████░░░░░░░░░░  38.11%
-🌙 Night         269 commits   ████░░░░░░░░░░░░░░░░  15.87%
+☀️ Morning       244 commits   ████░░░░░░░░░░░░░░░░░░  14.40%
+🌆 Daytime       536 commits   ████████░░░░░░░░░░░░░░  31.62%
+🌃 Evening       646 commits   ██████████░░░░░░░░░░░░  38.11%
+🌙 Night         269 commits   █████░░░░░░░░░░░░░░░░░  15.87%
 ```
 
-📅 **I'm Most Productive on Thursday**
+📅 **Most Productive Day: Thursday**
 
 ```text
-Monday           211 commits
-Tuesday          259 commits
-Wednesday        354 commits
-Thursday         458 commits
-Friday           173 commits
-Saturday         125 commits
-Sunday           115 commits
+Monday           211 commits   █████░░░░░░░░░░░░░░░░  12.45%
+Tuesday          259 commits   ██████░░░░░░░░░░░░░░░  15.28%
+Wednesday        354 commits   █████████░░░░░░░░░░░░  20.88%
+Thursday         458 commits   ████████████░░░░░░░░░  27.02%
+Friday           173 commits   ████░░░░░░░░░░░░░░░░░  10.21%
+Saturday         125 commits   ███░░░░░░░░░░░░░░░░░░░  07.37%
+Sunday           115 commits   ███░░░░░░░░░░░░░░░░░░░  06.78%
 ```
 
 📊 **This Week I Spent My Time On**
 
 ```text
-⚙️ DevOps Technologies:
-
-Python              1 hr 2 mins
-Linux / Bash        2 hrs 8 mins
-Docker              3 hrs 25 mins
-Kubernetes          2 hrs 40 mins
-Terraform           1 hr 45 mins
-Git & GitHub        1 hr 20 mins
-
-🛠️ Projects:
-
-devops-automation       4 hrs 20 mins
-docker-projects         3 hrs 15 mins
-kubernetes-labs         2 hrs 40 mins
-terraform-projects      2 hrs 5 mins
-python-automation       2 hrs 0 mins
+🐍 Python          1 hr 2 mins       █████░░░░░░░░░░░░░░░  05.87%
+🐧 Linux / Bash    2 hrs 8 mins      ███████░░░░░░░░░░░░░  12.17%
+🐳 Docker          3 hrs 25 mins     ██████████░░░░░░░░░░  20.00%
+☸️ Kubernetes      2 hrs 40 mins     ████████░░░░░░░░░░░░  15.60%
+🏗️ Terraform       1 hr 45 mins      ██████░░░░░░░░░░░░░░  10.20%
+🔄 Git & GitHub    1 hr 20 mins      █████░░░░░░░░░░░░░░░  07.80%
 ```
 
-<!--END_SECTION:waka-->
 
-_Last Updated on 25/12/2026_
 
 
 
