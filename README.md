@@ -88,7 +88,7 @@
 <table width="100%">
   <tr>
     <td width="65%" align="center" valign="middle">
-    <pre>
+```text
 ------------------------------------------------------------
 username: vitthal
 whoami: aspiring devops engineer
@@ -100,7 +100,7 @@ tools: git, github, vscode, linux, terminal
 focus: infrastructure automation, ci/cd, cloud engineering
 hobbies: programming, gaming, anime
 ------------------------------------------------------------
-</pre>
+```
     </td>
 
 <td width="35%" align="center" valign="middle">
