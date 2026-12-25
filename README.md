@@ -88,20 +88,19 @@
 <table width="100%">
   <tr>
     <td width="65%" align="center" valign="middle">
-     ```text
+    <pre>
 ------------------------------------------------------------
 username: vitthal
-whoami: aspiring devops engineer, automation enthusiast
-pronouns: he/him
-os: arch linux
+whoami: aspiring devops engineer
 role: integrated mca student
+os: arch linux
 languages: python, bash, yaml, sql
-learning: devops, docker, kubernetes, terraform, cloud
+learning: docker, kubernetes, terraform, cloud
 tools: git, github, vscode, linux, terminal
 focus: infrastructure automation, ci/cd, cloud engineering
 hobbies: programming, gaming, anime
 ------------------------------------------------------------
-```
+</pre>
     </td>
 
 <td width="35%" align="center" valign="middle">
