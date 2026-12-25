@@ -42,6 +42,22 @@
 </tr>
 </table>
 <br>
+```html
+<div align="center">
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Doto&size=28&duration=5964&pause=972&color=52A7FF&center=true&vCenter=true&repeat=false&width=500&height=52&lines=Hello...."
+    alt="Typing SVG" />
+  </a>
+
+  <br>
+
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Doto&size=22&duration=6800&pause=2000&color=52A7FF&center=true&vCenter=true&width=800&height=52&lines=I'm+Vitthal%2C+an+Aspiring+DevOps+Engineer+%E2%98%86;Automating+Infrastructure+and+Building+Reliable+Systems;Python+%7C+Linux+%7C+Docker+%7C+Kubernetes;Exploring+Cloud%2C+CI%2FCD+and+Automation+%E2%9C%A8"
+    alt="Typing SVG" />
+  </a>
+
+</div>
 
 <h2 align="center">Hey there! <img height="35" alt="Kyubey" src="https://raw.githubusercontent.com/innng/innng/master/assets/kyubey.gif"/></h2>
 
