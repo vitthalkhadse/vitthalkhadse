@@ -1,5 +1,5 @@
 <p align="left">
-  <img width="300" height="300" alt="Ray_Emoji" src="https://github.com/user-attachments/assets/478550d3-b186-4923-9d89-2e662211b635" />
+  <img width="50" height="50" alt="Ray_Emoji" src="https://github.com/user-attachments/assets/478550d3-b186-4923-9d89-2e662211b635" />
 
   <a href="https://git.io/typing-svg">
     <img align="center" src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=74A8FD&vCenter=true&width=650&lines=Hi!+I'm+Vitthal;Aspiring+DevOps+Engineer;Python+%7C+Linux+%7C+Docker+%7C+Kubernetes;Automating+Infrastructure+%26+Workflows;Building+Reliable+Systems;Learning+Cloud+%26+DevOps+Every+Day" alt="Typing SVG" />
