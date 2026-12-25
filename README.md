@@ -32,6 +32,7 @@
 </p>
 
 
+<img src="https://c.tenor.com/qGZ7viTKnZAAAAAC/tenor.gif" width="50000px" height="10px" >
 <!-- CommitVerse: singularity -->
 <p align="center">
   <img src="./assets/commitverse/singularity.svg" alt="Commit Singularity" width="100%" />
