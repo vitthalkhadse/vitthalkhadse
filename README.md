@@ -93,7 +93,7 @@
 username: vitthal
 whoami: aspiring devops engineer
 role: integrated mca student
-os: arch linux
+os: ubuntu linux
 languages: python, bash, yaml, sql
 learning: docker, kubernetes, terraform, cloud
 tools: git, github, vscode, linux, terminal
