@@ -68,34 +68,62 @@
 [![Emin's github activity graph](https://github-readme-activity-graph-nu.vercel.app/graph?username=Epsilon-Alpha&custom_title=Emin's%20Contribution%20Graph&hide_border=true&theme=tokyo-night&bg_color=none)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
+## ⚙️ DevOps Development Activity
+
+![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-XXX%20hrs%20XXX%20mins-blue?style=flat&logo=clockify&logoColor=white)
+
+**I'm a Night Owl 🌙**
+
+```text
+☀️ Morning       XXX commits
+🌆 Daytime       XXX commits
+🌃 Evening       XXX commits
+🌙 Night         XXX commits
+```
+
+📅 **My Most Productive Day: Thursday**
+
+```text
+Monday           XXX commits
+Tuesday          XXX commits
+Wednesday        XXX commits
+Thursday         XXX commits
+Friday           XXX commits
+Saturday         XXX commits
+Sunday           XXX commits
+```
+
+## 🚀 This Week I Spent My Time On
+
+```text
+💻 DevOps Technologies:
+
+🐍 Python          XX hrs XX mins
+🐧 Linux / Bash    XX hrs XX mins
+🐳 Docker          XX hrs XX mins
+☸️ Kubernetes      XX hrs XX mins
+⚙️ YAML            XX hrs XX mins
+🏗️ Terraform       XX hrs XX mins
+🔄 Git / GitHub    XX hrs XX mins
+☁️ Cloud           XX hrs XX mins
+
+🛠️ Projects:
+
+devops-automation       XX hrs XX mins
+docker-projects         XX hrs XX mins
+kubernetes-labs         XX hrs XX mins
+terraform-infrastructure XX hrs XX mins
+python-automation       XX hrs XX mins
+linux-administration    XX hrs XX mins
+```
+
+📊 **Always Learning | Automating | Deploying | Improving**
+
+<!--START_SECTION:waka-->
+<!-- WakaTime stats will be automatically updated here -->
+<!--END_SECTION:waka-->
 
 
-
-
----
-<p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7" />
-</p>
-
-<table>
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
-    </td>
-    <td width="50%">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=vitthalkhadse&theme=holi&animation=sequence&duration=5&utcOffset=5.5&title_color=1a5276&text_color=1a5276&bg_color=e5f0fa&border_color=5499c7&icon_color=5499c7&chart_color=5499c7"/>
-    </td>
-  </tr>
-</table>
----
 
 ## 🎓 About Me
 
