@@ -68,60 +68,54 @@
 [![Emin's github activity graph](https://github-readme-activity-graph-nu.vercel.app/graph?username=Epsilon-Alpha&custom_title=Emin's%20Contribution%20Graph&hide_border=true&theme=tokyo-night&bg_color=none)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
-## ⚙️ DevOps Development Activity
+<!--START_SECTION:waka-->
+![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-672%20hrs%2059%20mins-blue?style=flat)
 
-![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-XXX%20hrs%20XXX%20mins-blue?style=flat&logo=clockify&logoColor=white)
-
-**I'm a Night Owl 🌙**
+**I'm a DevOps Night Owl 🌙**
 
 ```text
-☀️ Morning       XXX commits
-🌆 Daytime       XXX commits
-🌃 Evening       XXX commits
-🌙 Night         XXX commits
+☀️ Morning       244 commits   ████░░░░░░░░░░░░░░░░  14.40%
+🌆 Daytime       536 commits   ████████░░░░░░░░░░░░  31.62%
+🌃 Evening       646 commits   ██████████░░░░░░░░░░  38.11%
+🌙 Night         269 commits   ████░░░░░░░░░░░░░░░░  15.87%
 ```
 
-📅 **My Most Productive Day: Thursday**
+📅 **I'm Most Productive on Thursday**
 
 ```text
-Monday           XXX commits
-Tuesday          XXX commits
-Wednesday        XXX commits
-Thursday         XXX commits
-Friday           XXX commits
-Saturday         XXX commits
-Sunday           XXX commits
+Monday           211 commits
+Tuesday          259 commits
+Wednesday        354 commits
+Thursday         458 commits
+Friday           173 commits
+Saturday         125 commits
+Sunday           115 commits
 ```
 
-## 🚀 This Week I Spent My Time On
+📊 **This Week I Spent My Time On**
 
 ```text
-💻 DevOps Technologies:
+⚙️ DevOps Technologies:
 
-🐍 Python          XX hrs XX mins
-🐧 Linux / Bash    XX hrs XX mins
-🐳 Docker          XX hrs XX mins
-☸️ Kubernetes      XX hrs XX mins
-⚙️ YAML            XX hrs XX mins
-🏗️ Terraform       XX hrs XX mins
-🔄 Git / GitHub    XX hrs XX mins
-☁️ Cloud           XX hrs XX mins
+Python              1 hr 2 mins
+Linux / Bash        2 hrs 8 mins
+Docker              3 hrs 25 mins
+Kubernetes          2 hrs 40 mins
+Terraform           1 hr 45 mins
+Git & GitHub        1 hr 20 mins
 
 🛠️ Projects:
 
-devops-automation       XX hrs XX mins
-docker-projects         XX hrs XX mins
-kubernetes-labs         XX hrs XX mins
-terraform-infrastructure XX hrs XX mins
-python-automation       XX hrs XX mins
-linux-administration    XX hrs XX mins
+devops-automation       4 hrs 20 mins
+docker-projects         3 hrs 15 mins
+kubernetes-labs         2 hrs 40 mins
+terraform-projects      2 hrs 5 mins
+python-automation       2 hrs 0 mins
 ```
 
-📊 **Always Learning | Automating | Deploying | Improving**
-
-<!--START_SECTION:waka-->
-<!-- WakaTime stats will be automatically updated here -->
 <!--END_SECTION:waka-->
+
+_Last Updated on 25/12/2026_
 
 
 
