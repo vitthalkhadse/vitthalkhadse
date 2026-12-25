@@ -87,7 +87,7 @@
 
 <table width="100%">
   <tr>
-    <td width="65%" align="center" valign="middle">
+    <td width="95%" align="center" valign="middle">
 ```text
 ------------------------------------------------------------
 username: vitthal
