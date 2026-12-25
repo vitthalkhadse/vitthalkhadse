@@ -29,9 +29,34 @@
 </td>
 
 <td>
-  <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:312E81,100:7C3AED&height=200&section=header&text=Vitthal%20Khadse&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20DevOps%20Engineer&descAlignY=58&descSize=18" width="100%" />
-</p>
+  ```html
+<details>
+
+<a href="YOUR_GITHUB_PROFILE_LINK">
+  <img
+    src="./docs/assets/devops-banner-en.svg"
+    width="100%"
+    alt="Hi! I'm Vitthal, an aspiring DevOps Engineer. Exploring Python, Linux, Docker, Kubernetes, Cloud and Automation."
+    title="Vitthal | DevOps Engineer"
+  />
+</a>
+
+<details>
+<summary><sub>⇄ ⚙️ Terminal Edition</sub></summary>
+
+<a href="YOUR_GITHUB_PROFILE_LINK">
+  <img
+    src="./docs/assets/devops-banner-terminal.svg"
+    width="100%"
+    alt="Terminal edition of my DevOps banner"
+    title="DevOps Terminal Edition"
+  />
+</a>
+
+</details>
+</details>
+```
+
 </td>
 
 <td>
