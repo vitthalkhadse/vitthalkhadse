@@ -29,7 +29,7 @@
 </td>
 
 <td>
-<img width="500" height="300" alt="banner" src="https://github.com/user-attachments/assets/e455614f-50fe-4de9-9349-66607778ffcf" />
+<img width="600" height="300" alt="banner" src="https://github.com/user-attachments/assets/e455614f-50fe-4de9-9349-66607778ffcf" />
 
 </td>
 
