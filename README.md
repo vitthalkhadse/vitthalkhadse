@@ -1,4 +1,10 @@
-# 👋 Hi, I'm Vitthal Khadse
+<p align="left">
+  <img align="center" alt="Gif-boo" height="45" src="img/gifs/boo.gif">
+
+  <a href="https://git.io/typing-svg">
+    <img align="center" src="https://readme-typing-svg.herokuapp.com?font=Share+Tech+Mono&pause=1000&color=74A8FD&vCenter=true&width=650&lines=Hi!+I'm+Vitthal;Aspiring+DevOps+Engineer;Python+%7C+Linux+%7C+Docker+%7C+Kubernetes;Automating+Infrastructure+%26+Workflows;Building+Reliable+Systems;Learning+Cloud+%26+DevOps+Every+Day" alt="Typing SVG" />
+  </a>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1026,50:312E81,100:7C3AED&height=200&section=header&text=Vitthal%20Khadse&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Aspiring%20DevOps%20Engineer&descAlignY=58&descSize=18" width="100%" />
