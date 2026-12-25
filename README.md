@@ -68,8 +68,7 @@
 [![Emin's github activity graph](https://github-readme-activity-graph-nu.vercel.app/graph?username=Epsilon-Alpha&custom_title=Emin's%20Contribution%20Graph&hide_border=true&theme=tokyo-night&bg_color=none)](https://github.com/ashutosh00710/github-readme-activity-graph)
 
 
-<!--START_SECTION:waka-->
-![Code Time](https://img.shields.io/badge/DevOps%20Code%20Time-672%20hrs%2059%20mins-blue?style=flat)
+
 
 ## ⚙️ DevOps Activity Stats
 
