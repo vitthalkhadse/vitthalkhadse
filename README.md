@@ -114,7 +114,7 @@ hobbies: programming, gaming, anime
 </table>
 
 <p align="center">
-  <a href="https://githubcard.com/vitthalkhadse/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-identity"><img src="https://githubcard.com/vitthalkhadse.svg?template=profile-instrument-identity" alt="GitHub profile card" width="600" /></a>
+  <a href="https://githubcard.com/vitthalkhadse/card?utm_source=github&amp;utm_medium=readme&amp;template=profile-instrument-identity"><img src="https://githubcard.com/vitthalkhadse.svg?template=profile-instrument-identity" alt="GitHub profile card" width="800" /></a>
 </p>
 
 
